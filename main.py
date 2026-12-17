@@ -1,4 +1,4 @@
-"""Smart fridge group-chat line: candidate scoring against the judge brief.
+"""What your smart fridge judges you for at 2 AM, in one group-chat line.
 
 Brief order: premise (fourth 2 AM opening, group chat), punchline in the
 final words, relatable 2 AM specificity, originality (no diet/respawn
