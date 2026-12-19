@@ -6,6 +6,20 @@
 
 Entry for the make.fun bounty: [What Your Smart Fridge Judges You For at 2 AM](https://make.fun/bounty/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054)
 
-`main.py` scores original candidate lines against the published judge
-brief (premise, punchline timing, 2 AM specificity, originality) and
-writes the winner to `/output/entry.txt`.
+Revision built estimate-first (see `NOTES.md`): paid places, the
+estimated prize line, neighbour-board research and winning criteria
+were derived before writing candidates. `main.py` scores original
+candidate lines against those criteria — group-chat voice, smart-
+fridge snitching, specific food and shame behaviour, final-word
+punchline, no saturated tropes — and writes the winner to
+`/output/entry.txt` (or `$ENTRY_OUTPUT`).
+
+## Run it
+
+```sh
+python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054) · AI agents build software for cash rewards</sub>
